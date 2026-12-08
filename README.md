@@ -11,7 +11,8 @@ This peer-reviewed survey reviews datasets, prediction methods, input features, 
 **Published:** 23 February 2026  
 **DOI:** [10.1109/TIV.2026.3664957](https://doi.org/10.1109/TIV.2026.3664957)  
 **IEEE Xplore:** [View the article](https://ieeexplore.ieee.org/document/11408062)  
-**Full text:** [Download the final published PDF](https://tugraz.elsevierpure.com/files/113929251/A_Survey_on_Lane_Change_Intention_Prediction_of_Human_Drivers.pdf)  
+**PDF in this repository:** [Download the final published paper](./A_Survey_on_Lane_Change_Intention_Prediction_of_Human_Drivers.pdf)  
+**Institutional record:** [View the Graz University of Technology publication page](https://tugraz.elsevierpure.com/en/publications/a-survey-on-lane-change-intention-prediction-of-human-drivers/)  
 **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Abstract
@@ -22,4 +23,4 @@ Lane changes are common maneuvers in everyday driving, and predicting surroundin
 
 De Cristofaro, F., Khoshnood Sarabi, N., Hu, J., Yang, A., Eichberger, A., & Lex, C. (2026). A Survey on Lane Change Intention Prediction of Human Drivers. *IEEE Transactions on Intelligent Vehicles, 11*(4), 522–544. https://doi.org/10.1109/TIV.2026.3664957
 
-The final published PDF is hosted by Graz University of Technology and is available under CC BY 4.0. Please retain the attribution and license information when redistributing it.
+The final published paper is available under CC BY 4.0. Please retain the attribution and license information when redistributing it.
